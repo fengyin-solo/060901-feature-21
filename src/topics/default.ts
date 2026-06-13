@@ -6,6 +6,8 @@ export const defaultTopics: TopicTemplate[] = [
     name: '最近烦心事',
     emoji: '😤',
     description: '分享最近让你困扰的事情，大家一起出主意',
+    duration: '3-5 分钟',
+    suitablePeople: '3-8 人',
     questions: [
       '最近工作/学习上遇到了什么瓶颈？',
       '有没有什么人际关系的烦恼？',
@@ -19,6 +21,8 @@ export const defaultTopics: TopicTemplate[] = [
     name: '想安利的歌',
     emoji: '🎵',
     description: '分享最近单曲循环的歌曲，说说背后的故事',
+    duration: '2-4 分钟',
+    suitablePeople: '2-10 人',
     questions: [
       '最近单曲循环的一首歌是什么？',
       '有没有一首歌对你有特殊意义？',
@@ -32,6 +36,8 @@ export const defaultTopics: TopicTemplate[] = [
     name: '八卦时间',
     emoji: '☕',
     description: '聊聊最近的趣事、瓜或者吐槽',
+    duration: '3-6 分钟',
+    suitablePeople: '3-10 人',
     questions: [
       '最近吃到了什么有意思的瓜？',
       '有没有什么让你大跌眼镜的事情？',
@@ -45,6 +51,8 @@ export const defaultTopics: TopicTemplate[] = [
     name: '求推荐',
     emoji: '💡',
     description: '互相推荐好东西，种草分享',
+    duration: '2-4 分钟',
+    suitablePeople: '2-8 人',
     questions: [
       '最近看过最好看的电影/剧是什么？',
       '有没有什么宝藏APP想推荐？',

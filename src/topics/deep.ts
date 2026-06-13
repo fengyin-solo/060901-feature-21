@@ -5,6 +5,8 @@ export const deepTopics: TopicTemplate = {
   name: '深度话题',
   emoji: '🤔',
   description: '深入内心的灵魂拷问，让聚会更有深度',
+  duration: '5-10 分钟',
+  suitablePeople: '2-6 人',
   questions: [
     '你人生中最大的转折点是什么？',
     '如果可以给十年前的自己一句话，你会说什么？',

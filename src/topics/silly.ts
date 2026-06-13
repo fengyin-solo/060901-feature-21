@@ -5,6 +5,8 @@ export const sillyTopics: TopicTemplate = {
   name: '无厘头话题',
   emoji: '🤪',
   description: '脑洞大开的沙雕问题，欢乐无限',
+  duration: '3-5 分钟',
+  suitablePeople: '3-10 人',
   questions: [
     '如果可以和任何动物对话一小时，你选什么动物？聊什么？',
     '如果必须放弃一个感官，你会放弃哪个？为什么？',

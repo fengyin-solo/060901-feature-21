@@ -294,19 +294,31 @@ const goToGame = () => {
           <label class="block text-sm font-medium text-gray-700 mb-2">
             选择话题类型
           </label>
-          <div class="grid grid-cols-3 gap-2">
+          <div class="grid grid-cols-2 gap-2">
             <button 
               v-for="template in allTopics" 
               :key="template.type"
-              class="p-3 rounded-xl border-2 transition-all text-center"
+              class="p-3 rounded-xl border-2 transition-all text-left"
               :class="{
                 'border-purple-500 bg-purple-50': selectedType === template.type,
                 'border-gray-200 hover:border-gray-300': selectedType !== template.type
               }"
               @click="selectType(template.type)"
             >
-              <div class="text-2xl mb-1">{{ template.emoji }}</div>
-              <div class="text-xs font-medium">{{ template.name }}</div>
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xl">{{ template.emoji }}</span>
+                <span class="text-sm font-medium">{{ template.name }}</span>
+              </div>
+              <div class="space-y-1">
+                <div class="flex items-center gap-1 text-xs text-gray-500">
+                  <span>⏱️</span>
+                  <span>{{ template.duration }}</span>
+                </div>
+                <div class="flex items-center gap-1 text-xs text-gray-500">
+                  <span>👥</span>
+                  <span>{{ template.suitablePeople }}</span>
+                </div>
+              </div>
             </button>
           </div>
         </div>

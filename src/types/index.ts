@@ -38,6 +38,8 @@ export interface TopicTemplate {
   name: string
   emoji: string
   description: string
+  duration: string
+  suitablePeople: string
   questions: string[]
 }
 
